@@ -134,9 +134,11 @@ export default function App() {
 
           <h2 className="hero-about-title">About</h2>
           <p className="hero-description">
-            Education and management professional with experience in
-            administration, research, data analysis, project coordination,
-            student support, and technology-enabled process improvement.
+            I am an Administrative Professional and Educator with over two
+            years of experience improving institutional workflows, records
+            management and student support. At the heart of my work is a
+            simple goal: building people-centered processes and support
+            systems that remove barriers and help students and teams thrive.
           </p>
 
           <div className="hero-buttons">
