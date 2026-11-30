@@ -3,6 +3,7 @@ import './index.css';
 const projects = [
   {
     title: 'First-Year Student Mentorship & Peer Advising Platform',
+    badge: 'Pilot',
     description:
       'Developed a peer mentorship initiative designed to help first-year students adjust to university life through structured guidance and support from senior students. The initiative focuses on student transition, academic adjustment, peer relationships and access to campus resources. It provides a framework for matching students with mentors based on academic interests and career goals while supporting mentorship coordination, student engagement and feedback to strengthen the overall student experience.',
     links: [
@@ -23,6 +24,7 @@ const projects = [
   },
   {
     title: 'Student Affairs Program Assessment & Feedback Pipeline',
+    badge: 'Pilot',
     description:
       'Developed a structured feedback process to gather and review students experiences after workshops, campus activities and student support programs. The project focuses on understanding student satisfaction, identifying areas for improvement and using student feedback to inform future program planning. It demonstrates how systematic feedback collection and program assessment can help student affairs professionals evaluate activities, respond to student needs and improve the overall campus experience.',
     links: [
@@ -50,6 +52,7 @@ const projects = [
   },
   {
     title: 'Automated Student Service Request Workflow',
+    badge: 'Pilot',
     description:
       'Created a digital service request workflow to help student support offices handle requests and respond to students much faster. Tested the system with 14 users to see how automated tracking can improve student services, reduce office delays, and streamline departmental communication.',
     links: [
@@ -73,6 +76,7 @@ const projects = [
   },
   {
     title: 'Student Performance Tracking Application',
+    badge: 'Demo',
     description:
       'Built a web application to help educators record continuous assessments and term results to monitor student progress. The platform helps organize student records, track academic milestones, and support data-driven student success and retention initiatives.',
     links: [
@@ -230,6 +234,7 @@ export default function App() {
             {projects.map((project, projectIndex) => (
               <article className="card project-card" key={project.title}>
                 <div className="project-heading">
+                  <span className="project-type-badge">{project.badge}</span>
                   <h3>{project.title}</h3>
                 </div>
                 <p className="project-description">{project.description}</p>
