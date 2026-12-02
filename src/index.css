@@ -457,6 +457,10 @@ p {
   gap: 28px;
 }
 
+.data-analysis-section {
+  margin-top: 48px;
+}
+
 .project-card {
   display: flex;
   min-width: 0;
