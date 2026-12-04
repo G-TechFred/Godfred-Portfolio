@@ -467,7 +467,7 @@ export default function App() {
             <div className="skill-group">
               <h3>Technology &amp; Application Development</h3>
               <p>
-                React, JavaScript, TypeScript, Python, Firebase, Supabase,
+                React, TypeScript, Python, Firebase, Supabase,
                 GitHub, VS Code, and application prototyping.
               </p>
             </div>
