@@ -100,7 +100,6 @@ const projects = [
         src: '/request-workflow.jpg',
         alt: 'Service request workflow overview',
       },
-      { src: '/request-2.jpg', alt: 'Student service request form' },
       { src: '/request-3.jpg', alt: 'Student service request records' },
       { src: '/request-4.jpg', alt: 'Request processing workflow' },
     ],
