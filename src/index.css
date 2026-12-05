@@ -53,6 +53,24 @@ a {
   text-decoration: none;
 }
 
+.skip-link {
+  position: fixed;
+  top: 12px;
+  left: 12px;
+  z-index: 1000;
+  padding: 10px 14px;
+  border-radius: 8px;
+  background: #102b4d;
+  color: #ffffff;
+  font-weight: 800;
+  transform: translateY(-160%);
+  transition: transform 0.2s ease;
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+}
+
 button,
 a {
   -webkit-tap-highlight-color: transparent;
@@ -1015,6 +1033,12 @@ footer p {
   color: #64748b;
   font-size: 0.82rem;
   text-align: center;
+}
+
+footer {
+  padding: 24px 0;
+  border-top: 1px solid #e2e8f0;
+  background: #f8fafc;
 }
 
 /* =========================================
