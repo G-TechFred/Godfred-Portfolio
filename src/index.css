@@ -1066,7 +1066,7 @@ a:focus-visible {
 ========================================= */
 @media (max-width: 900px) {
   .container {
-    width: min(calc(100% - 36px), 760px);
+    width: min(calc(100% - 48px), 1120px);
   }
 
   .section {
@@ -1292,5 +1292,200 @@ a:focus-visible {
     width: 130px;
     height: 130px;
     object-position: center 5%;
+  }
+}
+
+@media (min-width: 901px) {
+  .container {
+    width: min(1600px, calc(100% - 64px));
+  }
+
+  .section {
+    padding: 68px 0;
+  }
+
+  .hero {
+    padding: 76px 0 84px;
+  }
+
+  .hero-content {
+    display: grid;
+    max-width: 1600px;
+    grid-template-columns: 220px minmax(0, 1fr);
+    column-gap: 48px;
+    align-items: start;
+  }
+
+  .profile-photo-container {
+    grid-column: 1;
+    grid-row: 1 / span 5;
+    justify-content: center;
+    margin: 0;
+  }
+
+  .profile-photo {
+    width: 200px;
+    height: 200px;
+  }
+
+  .hero .eyebrow,
+  .hero h1,
+  .hero-about-title,
+  .hero-description,
+  .hero-buttons {
+    grid-column: 2;
+  }
+
+  .hero h1 {
+    max-width: 1100px;
+    margin-bottom: 12px;
+  }
+
+  .hero-about-title {
+    margin-top: 12px;
+  }
+
+  h2 {
+    margin-bottom: 20px;
+  }
+
+  .hero-description,
+  .projects-intro,
+  .contact-text {
+    max-width: 900px;
+  }
+
+  .projects-intro {
+    margin-bottom: 28px;
+  }
+
+  .data-analysis-section {
+    margin-top: 40px;
+  }
+
+  .case-study-gallery {
+    margin-bottom: 24px;
+  }
+
+  .project-gallery {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .gallery-image-wrapper {
+    aspect-ratio: 3 / 2;
+  }
+
+  .skills-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  #research .cards {
+    grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+    align-items: start;
+  }
+
+  #research .research-detail {
+    align-self: start;
+  }
+
+  #research .research-study-card {
+    grid-column: auto;
+  }
+
+  #certifications .container {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+    gap: 20px 24px;
+  }
+
+  #certifications .container > .eyebrow,
+  #certifications .container > h2,
+  #certifications .container > .projects-intro {
+    grid-column: 1 / -1;
+  }
+
+  #certifications .container > .eyebrow,
+  #certifications .container > h2,
+  #certifications .container > .projects-intro {
+    margin-bottom: 0;
+  }
+
+  #certifications .certificate-card {
+    max-width: none;
+    margin: 0;
+  }
+
+  #certifications .certificate-card:last-child {
+    display: flex;
+    grid-column: 1 / -1;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+  }
+
+  #certifications .certificate-card:last-child > .eyebrow {
+    margin-bottom: 0;
+  }
+
+  #certifications .certificate-card:last-child .certificate-details {
+    padding-top: 0;
+  }
+
+  #projects .data-analysis-section > .project-card {
+    display: grid;
+    height: auto;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-content: start;
+    gap: 18px;
+    border-radius: 16px;
+  }
+
+  #projects .data-analysis-section > .project-card > .project-heading,
+  #projects .data-analysis-section > .project-card > .card-label,
+  #projects .data-analysis-section > .project-card > .project-gallery,
+  #projects .data-analysis-section > .project-card > .project-actions {
+    grid-column: 1 / -1;
+  }
+
+  #projects .data-analysis-section > .project-card > .project-heading {
+    margin-bottom: 0;
+  }
+}
+
+@media (min-width: 1200px) {
+  #research .cards {
+    grid-template-columns: minmax(0, 0.65fr) minmax(0, 1.35fr);
+  }
+
+  .skills-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .research-details.research-findings {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .project-gallery {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1600px) {
+  #certifications .container {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  #certifications .certificate-card:last-child {
+    display: block;
+    grid-column: auto;
+  }
+
+  #certifications .certificate-card:last-child > .eyebrow {
+    margin-bottom: 14px;
+  }
+
+  #certifications .certificate-card:last-child .certificate-details {
+    padding-top: 22px;
   }
 }
