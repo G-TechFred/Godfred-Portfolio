@@ -3,7 +3,7 @@ import './index.css';
 const projects = [
   {
     title: 'Campus Connect: First-Year Student Peer-Support Platform',
-    badge: 'Featured Project',
+    badge: 'PILOT',
     date: 'October 2026',
     description:
       'A digital peer-support prototype exploring how first-year university students can connect with experienced students based on academic programs and career interests. The project focuses on student transition, peer guidance and access to support within the university community.',
