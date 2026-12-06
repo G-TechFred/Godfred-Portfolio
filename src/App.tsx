@@ -6,7 +6,7 @@ const projects = [
     badge: 'Featured Project',
     date: 'October 2026',
     description:
-      'A digital peer-support prototype exploring how first-year university students can connect with experienced students based on academic programmes and career interests. The project focuses on student transition, peer guidance and access to support within the university community.',
+      'A digital peer-support prototype exploring how first-year university students can connect with experienced students based on academic programs and career interests. The project focuses on student transition, peer guidance and access to support within the university community.',
     links: [
       {
         label: 'Quick Demo',
@@ -26,7 +26,7 @@ const projects = [
     badge: 'Pilot',
     date: 'October 2026',
     description:
-      'Developed a student feedback and programme assessment workflow connecting Google Forms and Google Sheets with a Looker Studio dashboard. It supports the collection, organization and review of student experiences after workshops, campus activities and student support programmes, demonstrating how feedback can inform programme evaluation and service improvement.',
+      'Developed a student feedback and program assessment workflow connecting Google Forms and Google Sheets with a Looker Studio dashboard. It supports the collection, organization and review of student experiences after workshops, campus activities and student support programs, demonstrating how feedback can inform program evaluation and service improvement.',
     links: [
       {
         label: 'Open Feedback Form',
@@ -39,7 +39,7 @@ const projects = [
     ],
     features: [
       'Student Engagement',
-      'Programme Evaluation',
+      'Program Evaluation',
       'Student Feedback',
       'Looker Studio',
     ],
@@ -47,7 +47,7 @@ const projects = [
       { src: '/survey-1.jpg', alt: 'Student feedback survey' },
       { src: '/survey-2.jpg', alt: 'Survey response collection' },
       { src: '/survey-3.jpg', alt: 'Student feedback data' },
-      { src: '/survey-4.jpg', alt: 'Programme assessment report' },
+      { src: '/survey-4.jpg', alt: 'Program assessment report' },
     ],
   },
   {
@@ -98,8 +98,9 @@ const projects = [
     images: [
       {
         src: '/request-workflow.jpg',
-        alt: 'Service request workflow overview',
+        alt: 'Student service request form',
       },
+      { src: '/request-2.jpg', alt: 'Student service request data' },
       { src: '/request-3.jpg', alt: 'Student service request records' },
       { src: '/request-4.jpg', alt: 'Request processing workflow' },
     ],
@@ -283,7 +284,7 @@ export default function App() {
                   learning and academic development of more than 25 students
                   during my university teaching practicum. Also provided
                   individual guidance to over 20 final-year students on
-                  university admission requirements, programme choices, fees
+                  university admission requirements, program choices, fees
                   and expectations of campus life, helping them better
                   understand their transition from senior high school to
                   higher education.
@@ -501,7 +502,7 @@ export default function App() {
                     developed to explore how technology can make the
                     transition into university easier for first-year students.
                     It provides a platform for new students to connect with
-                    experienced students based on academic programmes and
+                    experienced students based on academic programs and
                     career interests.
                   </p>
 
@@ -568,7 +569,7 @@ export default function App() {
 
                     <li>
                       <strong>Interest-Based Matching:</strong> Exploring
-                      connections based on academic programmes and career
+                      connections based on academic programs and career
                       interests.
                     </li>
 
@@ -712,7 +713,7 @@ export default function App() {
 
               <p className="projects-intro">
                 Using Digital Tools to Organize Student Feedback and Support
-                Programme Evaluation
+                Program Evaluation
               </p>
 
               <p className="academic-meta">October 2026</p>
@@ -768,12 +769,12 @@ export default function App() {
                     This project involved developing a digital workflow for
                     collecting, organizing and reviewing student feedback
                     following workshops, campus activities and student support
-                    programmes.
+                    programs.
                   </p>
 
                   <p>
                     The idea was to make feedback easier to organize and review
-                    so that programme coordinators and student support teams
+                    so that program coordinators and student support teams
                     can better understand participants&apos; experiences.
                   </p>
                 </article>
@@ -785,7 +786,7 @@ export default function App() {
                   <h3>Why the Workflow Was Needed</h3>
 
                   <p>
-                    Collecting feedback is only one part of programme
+                    Collecting feedback is only one part of program
                     assessment. Responses also need to be organized and
                     presented in a way that makes them easier to review.
                   </p>
@@ -800,7 +801,7 @@ export default function App() {
                     <li>Collecting feedback in a consistent format.</li>
                     <li>Organizing responses for easier review.</li>
                     <li>
-                      Presenting programme feedback in a clear visual format.
+                      Presenting program feedback in a clear visual format.
                     </li>
                   </ul>
                 </article>
@@ -868,7 +869,7 @@ export default function App() {
                   </div>
 
                   <p>
-                    The dashboard brings together programme feedback metrics
+                    The dashboard brings together program feedback metrics
                     and submitted responses to make the information easier to
                     review.
                   </p>
@@ -907,7 +908,7 @@ export default function App() {
 
                   <p>
                     This was a small pilot test and should not be interpreted
-                    as a formal evaluation of institutional programme outcomes.
+                    as a formal evaluation of institutional program outcomes.
                   </p>
                 </article>
 
@@ -923,7 +924,7 @@ export default function App() {
                     This project strengthened my practical understanding of
                     digital data collection, workflow coordination and
                     dashboard reporting. It also showed how organized feedback
-                    can support the review of student programmes and services.
+                    can support the review of student programs and services.
                   </p>
 
                   <strong>Future Improvements</strong>
@@ -932,7 +933,7 @@ export default function App() {
                     <li>Improve error handling and response processing.</li>
                     <li>Expand testing with more participants.</li>
                     <li>
-                      Compare feedback across different programmes and events.
+                      Compare feedback across different programs and events.
                     </li>
                     <li>Improve reporting and follow-up processes.</li>
                     <li>
@@ -1293,9 +1294,12 @@ export default function App() {
                   <h3>About the Project</h3>
 
                   <p>
-                    I developed a digital workflow prototype to help organize
-                    student service requests, improve request tracking and
-                    support communication between students and support offices.
+                    The Automated Student Service Request Workflow is a
+                    prototype designed to simplify how students submit
+                    requests and how administrative teams organize and follow
+                    up on them. It uses a digital form, Google Sheets and
+                    Google Apps Script to collect requests, organize
+                    submissions and automate email confirmations.
                   </p>
                 </article>
 
@@ -1656,7 +1660,7 @@ export default function App() {
                   Combined business administration coursework with
                   pedagogical training, building a foundation in business
                   education, teaching practice and student learning. The
-                  programme also provided experience in research methods,
+                  program also provided experience in research methods,
                   assessment and educational administration.
                 </p>
 
@@ -1764,7 +1768,7 @@ export default function App() {
 
                 <p>
                   Administrative coordination, records management, student
-                  guidance, academic support, programme assessment,
+                  guidance, academic support, program assessment,
                   documentation and operational reporting.
                 </p>
               </div>
@@ -1801,7 +1805,7 @@ export default function App() {
             <h2>Certifications &amp; Training</h2>
 
             <p className="projects-intro">
-              Completed professional certifications and learning programmes
+              Completed professional certifications and learning programs
               that support my analytical, administrative, communication and
               technology skills.
             </p>
